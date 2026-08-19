@@ -10,7 +10,7 @@ export default function Home() {
       </Head>
       <section className={utilStyles.headingMd}>
         <p>
-          Hello, I'm <strong>Rouenhowell Reyes</strong>. In my free time, I enjoy drawing, listening to video game OSTs, and eating chips. In 5 years, I see myself as a video game developer.
+          Hello, I'm <strong>Rouenhowell G. Reyes</strong>. In my free time, I enjoy drawing, listening to video game OSTs, and eating chips. In 5 years, I see myself as a video game developer.
         </p>
         <p>
           (This is a sample website - you’ll be building a site like this in{' '}
