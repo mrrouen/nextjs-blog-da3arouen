@@ -13,7 +13,7 @@ export default function Home() {
           Hello, I'm <strong>Rouenhowell G. Reyes</strong>. In my free time, I enjoy drawing, listening to video game OSTs, and eating chips. In 5 years, I see myself as a video game developer.
         </p>
         <p>
-          (This is a sample website - you’ll be building a site like this in{' '}
+          (This is a sample website - you’ll be building a site like this on{' '}
           <a href="https://nextjs.org/learn">our Next.js tutorial</a>.)
         </p>
       </section>
